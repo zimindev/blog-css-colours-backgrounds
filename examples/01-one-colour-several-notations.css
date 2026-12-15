@@ -1,0 +1,7 @@
+.hex  { color: #1f6feb; }
+.rgb  { color: rgb(31 111 235); }
+.hsl  { color: hsl(216 84% 52%); }   /* approximately the same blue */
+
+/* 50% transparency */
+.rgb-half { color: rgb(31 111 235 / 50%); }
+.hex-half { color: #1f6feb80; }

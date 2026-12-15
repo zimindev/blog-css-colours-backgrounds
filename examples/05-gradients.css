@@ -1,0 +1,15 @@
+.linear {
+  background: linear-gradient(135deg, #1f6feb, #8957e5);
+}
+
+.radial {
+  background: radial-gradient(circle at top left, #2ea043, #0d1117 70%);
+}
+
+/* a simple pie chart: 65% */
+.pie {
+  width: 120px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(#2ea043 65%, #d0d7de 0);
+}

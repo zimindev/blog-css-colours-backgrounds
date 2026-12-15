@@ -1,0 +1,3 @@
+.button        { background: hsl(216 84% 45%); }
+.button:hover  { background: hsl(216 84% 38%); }
+.button:active { background: hsl(216 84% 32%); }

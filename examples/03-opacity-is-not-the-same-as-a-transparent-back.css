@@ -1,0 +1,5 @@
+/* the whole block fades, including the text */
+.faded { opacity: 0.5; }
+
+/* only the background is transparent, the text stays clear */
+.glass { background: rgb(255 255 255 / 50%); }

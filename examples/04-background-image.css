@@ -1,0 +1,7 @@
+.hero {
+  background-color: #0d1117; /* shown while the image loads */
+  background-image: url("/img/hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
