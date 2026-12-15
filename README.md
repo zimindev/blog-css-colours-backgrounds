@@ -6,6 +6,8 @@
 
 📖 Read on the blog: [blog.zimin.dev/css-colours-backgrounds-and-gradients](https://blog.zimin.dev/css-colours-backgrounds-and-gradients/)
 
+▶️ Live demo: [zimindev.github.io/blog-css-colours-backgrounds](https://zimindev.github.io/blog-css-colours-backgrounds/)
+
 Hi, friends! Today we'll look at how to write colours in CSS, how to work with background images and how to draw gradients without a graphics editor.
 
 ## One colour, several notations

@@ -1,0 +1,17 @@
+.row { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 24px; }
+.box { display: grid; place-items: center; width: 180px; height: 180px; border-radius: 18px; }
+
+.linear { background: linear-gradient(135deg, #1f6feb, #8957e5); }
+.radial { background: radial-gradient(circle at top left, #2ea043, #0d1117 70%); }
+.conic  { border-radius: 50%; background: conic-gradient(#2ea043 65%, #d0d7de 0); }
+
+.button {
+  padding: 14px 28px;
+  font: inherit;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  background: hsl(216 84% 45%);
+}
+.button:hover  { background: hsl(216 84% 38%); }
+.button:active { background: hsl(216 84% 32%); }
